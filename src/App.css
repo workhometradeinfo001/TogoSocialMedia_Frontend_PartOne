@@ -1,0 +1,376 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+/*
+Login Page
+*/
+body {
+  background-color: #f0f2f5;
+  /* Facebook light gray background */
+  font-family: Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.fab-pointer {
+  cursor: pointer;
+}
+
+/* Custom class for the multi-color text gradient */
+.gradient-text-color {
+  /* 1. Define the linear gradient using the required colors */
+  background-image: linear-gradient(to right,
+      red,
+      /* Start with Red */
+      green,
+      /* Transition to Green */
+      rgb(136, 136, 86),
+      /* Transition to Yellow */
+      blue
+      /* End with Blue */
+    );
+
+  /* 2. Clip the background image to the shape of the text */
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  /* 3. Make the actual text color transparent so the gradient shines through */
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+
+  /* Optional: Ensure the text is bold for better gradient visibility */
+
+}
+
+/* Container to center the main content */
+.togo-container {
+  min-height: 100vh;
+  /* Full viewport height */
+  display: flex;
+  align-items: center;
+  /* Vertically center content */
+  justify-content: center;
+  /* Horizontally center content */
+  padding: 20px 0;
+}
+
+/* Left column (Logo and text) styling */
+.fb-text-column {
+  text-align: left;
+  padding-right: 32px;
+  /* Spacing between the two columns */
+}
+
+.fb-text-column h1 {
+  /* Facebook blue color */
+  font-size: 4rem;
+  /* Large font size for logo text */
+  margin-bottom: 0;
+  /* Remove default margin */
+  line-height: 1.2;
+}
+
+.fb-text-column p {
+  font-size: 1.75rem;
+  /* Large font size for tagline */
+  color: #1c1e21;
+  width: 90%;
+  /* Keep text width manageable */
+  margin-top: 10px;
+}
+
+/* Right column (Login Form) styling */
+.fb-form-column {
+  width: 100%;
+  max-width: 396px;
+  /* Typical width for the form card */
+}
+
+/* Form Card styling */
+.fb-form-card {
+  background-color: #fff;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .1), 0 8px 16px rgba(0, 0, 0, .1);
+  /* Subtle shadow */
+  padding: 20px;
+  text-align: center;
+}
+
+/* Input field styling */
+.fb-form-card .form-control {
+  height: 52px;
+  /* Taller input fields */
+  font-size: 17px;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  padding: 0 16px;
+}
+
+.fb-form-card .form-control:focus {
+  border-color: #1877f2;
+  /* Blue border on focus */
+  box-shadow: 0 0 0 1px #1877f2;
+  /* Blue focus outline */
+}
+
+/* Login button styling */
+.fb-btn-login {
+  background-color: #1877f2;
+  /* Facebook blue */
+  border-color: #1877f2;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  height: 48px;
+  width: 100%;
+  margin-top: 6px;
+}
+
+.fb-btn-login:hover {
+  background-color: #1360c4;
+  /* Slightly darker blue on hover */
+  color: #fff;
+  border-color: #166fe5;
+}
+
+
+
+/* Create New Account button styling */
+.fb-btn-create {
+  background-color: #42b72a;
+  /* Facebook green */
+  border-color: #42b72a;
+  color: #fff;
+  font-size: 17px;
+  font-weight: bold;
+  padding: 12px 12px;
+  height: auto;
+  text-decoration: none;
+}
+
+.fb-btn-create:hover {
+  background-color: #36a420;
+  /* Slightly darker green on hover */
+  border-color: #36a420;
+  color: #fff;
+}
+
+/* Create a page link */
+.fb-create-page-link {
+  font-size: 14px;
+  margin-top: 28px;
+}
+
+/* Media Query for mobile/smaller screens: Stack columns and adjust spacing */
+@media (max-width: 992px) {
+  .togo-container {
+    align-items: flex-start;
+    /* Start content at the top for smaller screens */
+  }
+
+  .fb-text-column {
+    text-align: center;
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+
+  .fb-text-column p {
+    width: 100%;
+    font-size: 1.5rem;
+  }
+
+  .fb-form-column {
+    max-width: 400px;
+    padding: 0 10px;
+  }
+}
+
+/*
+Create-Account
+*/
+/* 1. Left Panel (Visual/Branding) */
+.account-left-panel {
+  /* Full-screen height and custom background */
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+    url('https://source.unsplash.com/random/800x1200/?office,technology') no-repeat center center;
+  background-size: cover;
+}
+
+.panel-title {
+  /* Custom font for the main heading */
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+}
+
+/* 2. Right Panel (Form) Styling */
+.form-card {
+  max-width: 500px;
+  /* Constrain the form width for better readability */
+}
+
+/* 3. Form Input Styling */
+.form-control {
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+  padding: 0.75rem 1rem;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  /* Bootstrap primary color */
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* 4. Custom Button Styling (Optional: add a slight hover lift) */
+.custom-submit-btn {
+  border-radius: 0.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/*
+Create-Page
+*/
+.custom-wizard-card {
+  border-radius: 15px;
+  overflow: hidden;
+  /* Ensures the header background is contained */
+}
+
+/* Wizard Navigation Styling */
+.wizard-nav .nav-link {
+  color: #6c757d;
+  /* Muted color */
+  border: none;
+  border-radius: 0;
+  padding: 1rem 0;
+  font-weight: 700;
+  position: relative;
+  /* Adding a line separator between steps */
+}
+
+.wizard-nav .nav-link.active {
+  background-color: transparent;
+  color: #0d6efd;
+  /* Primary color when active */
+}
+
+/* Step Circle Design */
+.step-circle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin-right: 8px;
+  background-color: #6c757d;
+  color: white;
+  font-size: 0.9rem;
+  transition: background-color 0.3s;
+}
+
+.wizard-nav .nav-link.active .step-circle {
+  background-color: #0d6efd;
+  /* Primary color when active */
+}
+
+.wizard-nav .nav-link:disabled {
+  color: #adb5bd;
+  /* Fade out disabled steps */
+  cursor: not-allowed;
+}
+
+/* Profile Selection Cards */
+.profile-card {
+  transition: all 0.2s ease-in-out;
+  border-width: 2px;
+}
+
+.profile-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-check:checked+.profile-card {
+  background-color: #e0f0ff;
+  /* Light blue background for selected item */
+  border-color: #0d6efd;
+  color: #0d6efd;
+  box-shadow: 0 0 10px rgba(13, 110, 253, 0.5);
+}
+
+/*Home-------------*/
+
+.brand-logo-style {
+  width: 45px;
+  height: 45px;
+}
+.custom-pointer {
+  cursor: pointer;
+}
+.custom-pointer:hover {
+  color: #000;
+  transition: cubic-bezier(0.445, 0.05, 0.55, 0.95);
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sidebar-link {
+    color: #6c757d !important; /* Secondary Grey */
+    transition: all 0.2s ease-in-out;
+    border-radius: 4px;
+}
+
+.sidebar-link:hover {
+    background-color: #e9ecef; /* Light Grey background */
+    color: #000 !important;    /* Black text */
+}
+/* Add this for the Active state */
+.sidebar-link.active {
+    background-color: #e9ecef !important; /* Blue background (or your choice) */
+    color: rgb(0, 0, 0) !important;              /* White text */
+    font-weight: bold;
+}
